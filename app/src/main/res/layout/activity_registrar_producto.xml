@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp"
+    android:background="#0F2042">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registrar Producto"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFD700"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Código de Barra -->
+        <EditText
+            android:id="@+id/etCodigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Código de Barra"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Nombre Producto -->
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del Producto"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Descripción -->
+        <EditText
+            android:id="@+id/etDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Precio Compra -->
+        <EditText
+            android:id="@+id/etPrecioCompra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio de Compra"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Precio Venta -->
+        <EditText
+            android:id="@+id/etPrecioVenta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio de Venta"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Stock Actual -->
+        <EditText
+            android:id="@+id/etStockActual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stock Actual"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Stock Mínimo -->
+        <EditText
+            android:id="@+id/etStockMinimo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stock Mínimo"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/edittext_bg"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#FFD700"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Botón Registrar -->
+        <Button
+            android:id="@+id/btnRegistrarProducto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar Producto"
+            android:textColor="#0F2042"
+            android:backgroundTint="#FFD700"
+            android:textAllCaps="false"
+            android:paddingVertical="12dp"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+</ScrollView>
